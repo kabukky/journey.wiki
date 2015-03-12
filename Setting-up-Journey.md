@@ -17,13 +17,13 @@ Journey is now running.
 
 To visit your Journey blog, open
 
-    http://127.0.0.1:8081
+    http://127.0.0.1:8084
 
 in your browser. You probably haven't written any blog posts to display yet. Let's change that.
 
 Open
 
-    http://127.0.0.1:8081/admin
+    http://127.0.0.1:8084/admin
 
 in your browser. Fill out the information to create your Journey admin account. In the next step, log in using the user name and password you just provided.
 
@@ -39,13 +39,13 @@ By editing the "config.json" file in your Journey root directory, you'll change 
 
 **"HttpHostAndPort"**
 
-This will change the port the Journey *http* server is listening on. If you don't want to bind to a particular ip address, writing just ":port number" as the value is fine (e.g. ":8081")
+This will change the port the Journey *http* server is listening on. If you don't want to bind to a particular ip address, writing just ":port number" as the value is fine (e.g. ":8084")
 
 NOTE: If you want to change the port to 80 (HTTP default) you will probably have to set your firewall to redirect from port 80 to your Journey port or run Journey as root.
 
 **"HttpsHostAndPort"**
 
-This will change the port the Journey *https* server is listening on. If you don't want to bind to a particular ip address, writing just ":port number" as the value is fine (e.g. ":8082")
+This will change the port the Journey *https* server is listening on. If you don't want to bind to a particular ip address, writing just ":port number" as the value is fine (e.g. ":8085")
 
 NOTE: If you want to change the port to 443 (HTTPS default) you will probably have to set your firewall to redirect from port 443 to your Journey port or run Journey as root.
 
