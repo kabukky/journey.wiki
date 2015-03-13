@@ -39,41 +39,47 @@ By editing the "config.json" file in your Journey root directory, you'll change 
 
 **"HttpHostAndPort"**
 
-This will change the port the Journey *http* server is listening on. If you don't want to bind to a particular ip address, writing just ":port number" as the value is fine (e.g. ":8084")
+This will change the port the Journey *HTTP* server is listening on. If you don't want to bind to a particular ip address, writing just ":port number" as the value is fine (e.g. ":8084")
 
 NOTE: If you want to change the port to 80 (HTTP default) Journey will probably need root privileges. There are at least three possibilities to run Journey and bind to a lower port: 1) run Journey as root (bad idea!), 2) use something like setcap (sudo setcap 'cap_net_bind_service=+ep' /path/to/journey/executable) to grant Journey root privileges only for binding (good idea!), or 3) set your firewall to redirect from port 80 to your higher Journey port (good idea!).
 
 **"HttpsHostAndPort"**
 
-This will change the port the Journey *https* server is listening on. If you don't want to bind to a particular ip address, writing just ":port number" as the value is fine (e.g. ":8085")
+This will change the port the Journey *HTTPS* server is listening on. If you don't want to bind to a particular ip address, writing just ":port number" as the value is fine (e.g. ":8085")
 
 NOTE: If you want to change the port to 443 (HTTPS default) Journey will probably need root privileges. There are at least three possibilities to run Journey and bind to a lower port: 1) run Journey as root (bad idea!), 2) use something like setcap (sudo setcap 'cap_net_bind_service=+ep' /path/to/journey/executable) to grant Journey root privileges only for binding (good idea!), or 3) set your firewall to redirect from port 443 to your higher Journey port (good idea!).
 
 **"HttpsUsage"**
 
-This will change the https setting of your Journey blog. There are three possible values:
+This will change the *HTTPS* setting of your Journey blog. There are three possible values:
 - "None"
-  - Your Journey blog and admin area will only be accessible by http, NO https support is available.
+  - Your Journey blog and admin area will only be accessible by HTTPS, NO HTTPS support is available.
 - "AdminOnly"
-  - Your admin area will ONLY be accessible by https (http connections will be redirected to https), your Journey blog will be accessible by both http and https.
+  - Your admin area will ONLY be accessible by HTTPS (HTTP connections will be redirected to HTTPS), your Journey blog will be accessible by both HTTP and HTTPS.
 - "All"
-  - Your Journey blog and admin area will ONLY be accessible by https (http connections will be redirected to https).
+  - Your Journey blog and admin area will ONLY be accessible by HTTPS (HTTP connections will be redirected to HTTPS).
 
 NOTE: For a minimum of security, "HttpsUsage" should always be set to at least "AdminOnly" to ensure your login credentials and cookies are being sent using an encrypted connection.
 
-When https is enabled ("HttpsUsage" is not set to "None"), you have to provide files containing a certificate and matching private key for the server.
+When HTTPS is enabled ("HttpsUsage" is not set to "None"), you have to provide files containing a certificate and matching private key for the server.
 
 Those files have to be placed in the content/https folder (e.g. /home/your-user/journey/content/https) as cert.pem and key.pem.
 
-If Https is enabled and the cert.pem and cert.key files are not present in this directory, the application will generate new cert.pem and cert.key files upon startup.
+If HTTPS is enabled and the cert.pem and cert.key files are not present in this directory, the application will generate new cert.pem and cert.key files upon startup.
 
 Replace those files with your own as soon as possible and don't use them in production.
 
 **"Url"**
 
-This will change the url of your Journey blog. You have to change this to the host name the blog is supposed to be reachable under.
+This will change the url of your Journey blog. Change this to the host name the blog is supposed to be reachable under (e.g. "www.myblog.com").
 
-The "Url" setting is used to generate links to the blog (rss feeds and @blog.url helper) and to redirect incoming http connections to https.
+The "HttpUrl" setting is used to generate links to the blog (rss feeds and @blog.url helper).
+
+**"HttpsUrl"**
+
+This will change the *HTTPS* url of your Journey blog. Change this to the host name the blog is supposed to be reachable under (e.g. "www.myblog.com"). On a production server, this is usually set to the same value as Url. It will probably only differ when you do not use the standard HTTPS port (443).
+
+The "HttpsUrl" setting is used to redirect incoming HTTP connections to HTTPS.
 
 ### 3. Choose a theme
 The Promenade theme is included by default to make Journey work out of the box. However, it is only intended to be used on a one author, personal website.
