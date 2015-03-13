@@ -41,13 +41,13 @@ By editing the "config.json" file in your Journey root directory, you'll change 
 
 This will change the port the Journey *http* server is listening on. If you don't want to bind to a particular ip address, writing just ":port number" as the value is fine (e.g. ":8084")
 
-NOTE: If you want to change the port to 80 (HTTP default) you will probably have to set your firewall to redirect from port 80 to your Journey port or run Journey as root.
+NOTE: If you want to change the port to 80 (HTTP default) Journey will probably need root privileges. There are at least three possibilities to run Journey and bind to a lower port: 1) run Journey as root (bad idea!), 2) use something like setcap (sudo setcap 'cap_net_bind_service=+ep' /path/to/journey/executable) to grant Journey root privileges only for binding (good idea!), or 3) set your firewall to redirect from port 80 to your higher Journey port (good idea!).
 
 **"HttpsHostAndPort"**
 
 This will change the port the Journey *https* server is listening on. If you don't want to bind to a particular ip address, writing just ":port number" as the value is fine (e.g. ":8085")
 
-NOTE: If you want to change the port to 443 (HTTPS default) you will probably have to set your firewall to redirect from port 443 to your Journey port or run Journey as root.
+NOTE: If you want to change the port to 443 (HTTPS default) Journey will probably need root privileges. There are at least three possibilities to run Journey and bind to a lower port: 1) run Journey as root (bad idea!), 2) use something like setcap (sudo setcap 'cap_net_bind_service=+ep' /path/to/journey/executable) to grant Journey root privileges only for binding (good idea!), or 3) set your firewall to redirect from port 443 to your higher Journey port (good idea!).
 
 **"HttpsUsage"**
 
