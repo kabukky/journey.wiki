@@ -43,7 +43,7 @@ A short explanation:
 - The "HttpsUrl" setting will be used to redirect incoming HTTP connections to HTTPS. This is almost always the same value as "Url" unless you are using a non-standard port for HTTPS.
 
 ### 3. Configure Journey
-We will be using setcap to start Journey. This will allow us to run Journey using our default user while still be able to bind to low ports (80 and 443, which only root can bind to).
+We will be using setcap to grant special privileges to the Journey executable. This will allow us to run Journey using our default user while still be able to bind to low ports (80 and 443, which only root can bind to).
 
 Install setcap by running:
 
