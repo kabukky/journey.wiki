@@ -1,6 +1,6 @@
 This page will show you how to set up Journey. Please read all steps before using Journey in production.
 
-If you's like to set up Journey on a linux server, head over to [Installing Journey on Ubuntu Server](Installing-Journey-on-Ubuntu-Server) for a step-by-step tutorial.
+NOTE: If you'd like to set up Journey on a linux server, head over to [Installing Journey on Ubuntu Server](Installing-Journey-on-Ubuntu-Server) for a step-by-step tutorial.
 
 ### 1. Start Journey for the first time
 In your Terminal, navigate to your Journey folder (e.g. /home/your-user/journey/) and start Journey by typing
