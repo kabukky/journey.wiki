@@ -11,7 +11,7 @@ or
 
     journey.exe
 
-when using Windows. Alternatively, you can just double-click on journey.exe
+when using Windows. Alternatively, you can just double-click the executable.
 
 Journey is now running.
 
