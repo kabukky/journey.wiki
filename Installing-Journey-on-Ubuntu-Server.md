@@ -87,7 +87,7 @@ Finally, we'll start our newly created Journey service with:
 
 And we're done! Journey is now running in the background and will be started automatically after a reboot, crash, etc.
 
-### 3. Use Journey
+### 4. Use Journey
 Visit your url (the one you provided in the "config.json", remember? Of course, you have to have it pointed to your Linux server) in your browser to see your new Journey blog in all its glory.
 
 To create your admin account, visit:
@@ -104,7 +104,7 @@ After that, restart Journey to load the new certificates:
 
     sudo service journey restart
 
-### 4. Customize your blog
+### 5. Customize your blog
 The Promenade theme is included by default to make Journey work out of the box. However, it is only intended to be used on a one author, personal website.
 
 For a fully fledged, multiple author blog experience try the [Casper](https://github.com/TryGhost/Casper) theme from the makers of Ghost.
@@ -113,5 +113,5 @@ For a fully fledged, multiple author blog experience try the [Casper](https://gi
 
 After that, try [some other themes](http://marketplace.ghost.org/)! There's a whole world of Ghost themes out there. Find the one you like best.
 
-### 5. Write your own theme
+### 6. Write your own theme
 Finally, you can always write your own theme and use it with Journey. Start by visiting [http://themes.ghost.org](http://themes.ghost.org) and by reading one of the many tutorials that show you how to create a Ghost theme!
