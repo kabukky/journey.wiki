@@ -20,4 +20,4 @@ Still in that journey folder run
 
 This will build the Journey binary.
 
-You may copy the "journey" binary file, the "content" folder, the "built-in" folder and the "config.json" file to a new location (e. g. /home/your-user/journey/). Then run the Journey binary from that new location to start the server.
+You may copy the "journey" binary file, the "content" folder, the "built-in" folder and the "config.json" file to a new location (e. g. /home/youruser/journey/). Then run the Journey binary from that new location to start the server.
