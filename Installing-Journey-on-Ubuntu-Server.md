@@ -57,7 +57,7 @@ Here's how you create the upstart script. Again, using nano as the editor:
 
     sudo nano /etc/init/journey.conf
 
-Paste in the following text (and replace every occurrence of "kabukky" with your own user name):
+Paste in the following text (and replace every occurrence of "youruser" with your own user name):
 
     # Journey Daemon
     
@@ -71,10 +71,10 @@ Paste in the following text (and replace every occurrence of "kabukky" with your
     console none
     
     pre-start script
-    	setcap 'cap_net_bind_service=+ep' /home/kabukky/journey/journey
+    	setcap 'cap_net_bind_service=+ep' /home/youruser/journey/journey
     end script
     
-    exec su - kabukky -c "/home/kabukky/journey/journey"
+    exec su - youruser -c "/home/youruser/journey/journey"
     
 
 Ctrl + X will exit nano. Don't forget to save the file. Note that this example assumes your journey executable is located in your home directory in a folder named "journey".
@@ -96,7 +96,7 @@ and enter your details. Your browser will probably show you a warning/error abou
 
 However, to make your blog accessible to all readers using https, you'll need to generate certificates via a trusted CA (certificate authority). A free one would be [StartSSL](https://www.startssl.com/).
 
-After you have acquired those, place the certificate and matching private key as "cert.pem" and "key.pem" in the content/https folder of your Journey installation (e.g. /home/your-user/journey/content/https), overwriting the old ones.
+After you have acquired those, place the certificate and matching private key as "cert.pem" and "key.pem" in the content/https folder of your Journey installation (e.g. /home/youruser/journey/content/https), overwriting the old ones.
 
 After that, restart Journey to load the new certificates:
 
@@ -107,7 +107,7 @@ The Promenade theme is included by default to make Journey work out of the box. 
 
 For a fully fledged, multiple author blog experience try the [Casper](https://github.com/TryGhost/Casper) theme from the makers of Ghost.
 
-[Download it](https://github.com/TryGhost/Casper/releases) and place the Casper directory in the content/themes folder of your Journey installation (e.g. /home/your-user/journey/content/themes). Then select Casper from your admin panel under Settings/Blog.
+[Download it](https://github.com/TryGhost/Casper/releases) and place the Casper directory in the content/themes folder of your Journey installation (e.g. /home/youruser/journey/content/themes). Then select Casper from your admin panel under Settings/Blog.
 
 After that, try [some other themes](http://marketplace.ghost.org/)! There's a whole world of Ghost themes out there. Find the one you like best.
 
