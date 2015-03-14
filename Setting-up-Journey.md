@@ -3,7 +3,7 @@ This page will show you how to set up Journey. Please read all steps before usin
 NOTE: If you'd like to set up Journey on a linux server, head over to [Installing Journey on Ubuntu Server](Installing-Journey-on-Ubuntu-Server) for a step-by-step tutorial.
 
 ### 1. Start Journey for the first time
-In your Terminal, navigate to your Journey folder (e.g. /home/your-user/journey/) and start Journey by typing
+In your Terminal, navigate to your Journey folder (e.g. /home/youruser/journey/) and start Journey by typing
 
     ./journey
 
@@ -65,7 +65,7 @@ NOTE: For a minimum of security, "HttpsUsage" should always be set to at least "
 
 When HTTPS is enabled ("HttpsUsage" is not set to "None"), you have to provide files containing a certificate and matching private key for the server.
 
-Those files have to be placed in the content/https folder (e.g. /home/your-user/journey/content/https) as cert.pem and key.pem.
+Those files have to be placed in the content/https folder (e.g. /home/youruser/journey/content/https) as cert.pem and key.pem.
 
 If HTTPS is enabled and the cert.pem and cert.key files are not present in this directory, the application will generate new cert.pem and cert.key files upon startup.
 
@@ -88,7 +88,7 @@ The Promenade theme is included by default to make Journey work out of the box. 
 
 For a fully fledged, multiple author blog experience try the [Casper](https://github.com/TryGhost/Casper) theme from the makers of Ghost.
 
-[Download it](https://github.com/TryGhost/Casper/releases) and place the Casper directory in the content/themes folder of your Journey installation (e.g. /home/your-user/journey/content/themes). Then select Casper from your admin panel under Settings/Blog.
+[Download it](https://github.com/TryGhost/Casper/releases) and place the Casper directory in the content/themes folder of your Journey installation (e.g. /home/youruser/journey/content/themes). Then select Casper from your admin panel under Settings/Blog.
 
 After that, try [some other themes](http://marketplace.ghost.org/)! There's a whole world of Ghost themes out there. Find the one you like best.
 
