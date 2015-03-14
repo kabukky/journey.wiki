@@ -30,11 +30,13 @@ Use your favorite text editor to edit the "config.json" file. We will be using n
 
  Then change the values to reflect the following settings (replace "www.kaihag.com" with your own url):
 
-    "HttpHostAndPort":":80"
-    "HttpsHostAndPort":":443"
-    "HttpsUsage":"AdminOnly"
-    "Url":"www.kaihag.com"
+    {
+    "HttpHostAndPort":":80",
+    "HttpsHostAndPort":":443",
+    "HttpsUsage":"AdminOnly",
+    "Url":"www.kaihag.com",
     "HttpsUrl":"www.kaihag.com"
+    }
 
 A short explanation:
 - The "HttpHostAndPort" and "HttpHostAndPort" settings will set the ports Journey is listening on. We changed them to the default HTTP and HTTPS ports.
