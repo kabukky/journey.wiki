@@ -96,7 +96,7 @@ and enter your details. Your browser will probably show you a warning/error abou
 
 However, to make your blog accessible to all readers using https, you'll need to generate certificates via a trusted CA (certificate authority). A free one would be [StartSSL](https://www.startssl.com/).
 
-After you have acquired those, place the certificate and matching private key as "cert.pem" and "key.pem" in in the content/https folder of your Journey installation (e.g. /home/kabukky/journey/content/https), overwriting the old ones.
+After you have acquired those, place the certificate and matching private key as "cert.pem" and "key.pem" in in the content/https folder of your Journey installation (e.g. /home/your-user/journey/content/https), overwriting the old ones.
 
 After that, restart Journey to load the new certificates:
 
