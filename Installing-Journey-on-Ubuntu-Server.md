@@ -11,7 +11,7 @@ This will download the zip file to your home directory. Then run:
 
     unzip journey-linux-amd64.zip
 
-Now remove the zip file:
+Now you can delete the zip file:
 
     rm journey-linux-amd64.zip
 
