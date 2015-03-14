@@ -24,11 +24,11 @@ After that, change into the journey folder:
     cd journey
 
 ### 2. Configure Journey
-Use your favorite text editor to edit the "config.json" file. We will be using nano in this example. Run:
+Use your favorite text editor to edit the "config.json" file. We will be using nano in this example (if you don't have nano installed, run `sudo apt-get install nano`). To edit the file run:
 
     nano config.json
 
- Then change the values to reflect the following settings:
+ Then change the values to reflect the following settings (replace "www.kaihag.com" with your own url):
 
     "HttpHostAndPort":":80"
     "HttpsHostAndPort":":443"
@@ -37,15 +37,69 @@ Use your favorite text editor to edit the "config.json" file. We will be using n
     "HttpsUrl":"www.kaihag.com"
 
 A short explanation:
-- The "HttpHostAndPort" and "HttpHostAndPort" settings will set the ports Journey is listening on. We changed that to the HTTP and HTTPS default ports.
-- "HttpsUsage" tells Journey how redirection to HTTPS should be handled. "AdminOnly" forces the admin area to be transmitted via HTTPS for security. Other settings are "None" (no HTTPS support) and "All" (all connections both to the admin area and to the blog are forced to HTTPS).
-- The "Url" setting will be used when Journey needs to generate links to your blog (e.g. in the rss feed).
+- The "HttpHostAndPort" and "HttpHostAndPort" settings will set the ports Journey is listening on. We changed them to the default HTTP and HTTPS ports.
+- "HttpsUsage" tells Journey how redirection to HTTPS should be handled. "AdminOnly" forces the admin area to be transmitted via HTTPS for security. The other settings are "None" (no HTTPS support) and "All" (all connections both to the admin area and to the blog are forced to HTTPS).
+- The "Url" setting will be used by Journey to generate links to your blog (e.g. in the rss feed).
 - The "HttpsUrl" setting will be used to redirect incoming HTTP connections to HTTPS. This is almost always the same value as "Url" unless you are using a non-standard port for HTTPS.
 
-### 3. Configure Journey
-We will be using setcap to grant special privileges to the Journey executable. This will allow us to run Journey using our default user while still be able to bind to low ports (80 and 443, which only root can bind to).
+Ctrl + X will exit nano. Don't forget to save the file.
+
+### 3. Create and run the Journey daemon
+We will be using setcap to grant special privileges to the Journey executable. This will allow us to run Journey through our default user while still being able to bind to low ports (80 and 443, which only root can bind to).
 
 Install setcap by running:
 
     sudo apt-get install libcap2-bin
 
+After that, we'll create a new upstart script. Upstart is the Ubuntu init daemon that starts and supervises tasks on the system. It'll start Journey after a reboot and keep it running. However, it is slowly being replaced by other systems. If your Linux distribution ships without upstart, you can use a multitude of alternatives including restartd, supervise (daemontools), monit, supervisord or write an init script and place it in /etc/init.d.
+
+Here's how you create the upstart script. Again, using nano as the editor:
+
+    sudo nano /etc/init/journey.conf
+
+Paste in the following text (and replace every occurrence of "kabukky" with your own user name):
+
+    # Journey Daemon
+    
+    description	"Journey Daemon"
+    author		"kabukky"
+    
+    start on runlevel [2345]
+    stop on runlevel [!2345]
+    
+    respawn
+    console none
+    
+    pre-start script
+    	sudo setcap 'cap_net_bind_service=+ep' /home/kabukky/journey/journey
+    end script
+    
+    exec su - kabukky -c "/home/kabukky/journey/journey"
+    
+
+Ctrl + X will exit nano. Don't forget to save the file. Note that this example assumes your journey executable is located in your home directory in a folder named "journey".
+
+Finally, we'll start our newly created Journey service with:
+
+    sudo service journey start
+
+And we're done! Journey is now running in the background and will be started automatically after a reboot, crash, etc.
+
+### 3. Use Journey
+Visit your url (the one you provided in the "config.json", remember? Of course, you have to have it pointed to your Linux server) in your browser to see your new Journey blog in all its glory.
+
+To create your admin account, visit:
+
+    https://yourblogurl/admin
+
+and enter your details. Your browser will probably show you a warning/error about the certificate. This happens because Journey has generated its own certificate upon start up. You can add an exception to your browser if you wish.
+
+However, to make your blog accessible to all readers using https, you'll need to generate certificates via a trusted CA (certificate authority). A free one would be [StartSSL](https://www.startssl.com/).
+
+After you have acquired those, place the certificate and matching private key as "cert.pem" and "key.pem" in in the content/https folder of your Journey installation (e.g. /home/kabukky/journey/content/https), overwriting the old ones.
+
+After that, restart Journey to load the new certificates:
+
+    sudo service journey restart
+
+And you are done. Now pick a beautiful Ghost theme to go along with your blog!
