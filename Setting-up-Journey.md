@@ -77,7 +77,7 @@ Replace those files with your own as soon as possible and don't use them in prod
 
 This will change the url of your Journey blog. Change this to the host name the blog is supposed to be reachable under (e.g. "www.myblog.com").
 
-The "HttpUrl" setting is used to generate links to the blog (rss feeds and @blog.url helper).
+The "Url" setting is used to generate links to the blog (rss feeds and @blog.url helper).
 
 **"HttpsUrl"**
 
