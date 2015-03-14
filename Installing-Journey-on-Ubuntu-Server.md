@@ -24,7 +24,7 @@ After that, change into the journey folder:
     cd journey
 
 ### 2. Configure Journey
-Use your favorite text editor to edit the "config.json" file. We will be using nano in this example (if you don't have nano installed, run `sudo apt-get install nano`). To edit the file run:
+Use your favorite text editor to edit the "config.json" file. We will be using nano in this example (if you don't have nano installed, run `sudo apt-get install nano`). To edit the file, run:
 
     nano config.json
 
