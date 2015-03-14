@@ -71,7 +71,7 @@ Paste in the following text (and replace every occurrence of "kabukky" with your
     console none
     
     pre-start script
-    	sudo setcap 'cap_net_bind_service=+ep' /home/kabukky/journey/journey
+    	setcap 'cap_net_bind_service=+ep' /home/kabukky/journey/journey
     end script
     
     exec su - kabukky -c "/home/kabukky/journey/journey"
