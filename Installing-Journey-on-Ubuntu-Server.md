@@ -96,10 +96,18 @@ and enter your details. Your browser will probably show you a warning/error abou
 
 However, to make your blog accessible to all readers using https, you'll need to generate certificates via a trusted CA (certificate authority). A free one would be [StartSSL](https://www.startssl.com/).
 
-After you have acquired those, place the certificate and matching private key as "cert.pem" and "key.pem" in in the content/https folder of your Journey installation (e.g. /home/your-user/journey/content/https), overwriting the old ones.
+After you have acquired those, place the certificate and matching private key as "cert.pem" and "key.pem" in the content/https folder of your Journey installation (e.g. /home/your-user/journey/content/https), overwriting the old ones.
 
 After that, restart Journey to load the new certificates:
 
     sudo service journey restart
 
-And you are done. Now pick a beautiful Ghost theme to go along with your blog!
+### 4. Customize your blog
+
+The Promenade theme is included by default to make Journey work out of the box. However, it is only intended to be used on a one author, personal website.
+
+For a fully fledged, multiple author blog experience try the [Casper](https://github.com/TryGhost/Casper) theme from the makers of Ghost.
+
+[Download it](https://github.com/TryGhost/Casper/releases) and place the Casper directory in the content/themes folder of your Journey installation (e.g. /home/your-user/journey/content/themes). Then select Casper from your admin panel under Settings/Blog.
+
+After that, try [some other themes](http://marketplace.ghost.org/)! There's a whole world of Ghost themes out there. Find the one you like best.
