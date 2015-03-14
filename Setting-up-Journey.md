@@ -2,8 +2,8 @@ This page will show you how to set up Journey. Please read all steps before usin
 
 NOTE: If you'd like to set up Journey on a linux server, head over to [Installing Journey on Ubuntu Server](Installing-Journey-on-Ubuntu-Server) for a step-by-step tutorial.
 
-### 1. Start Journey for the first time
-Go to <https://github.com/kabukky/journey/releases> and download to the latest Journey release package for your platform. Then extract the zip file anywhere you like (e.g. in you users home folder).
+### 1. Install Journey
+Go to <https://github.com/kabukky/journey/releases> and download the latest Journey release package for your platform. Then extract the zip file anywhere you like (e.g. in you users home folder).
 
 In your Terminal, navigate to your Journey folder (e.g. /home/youruser/journey/) and start Journey by typing
 
