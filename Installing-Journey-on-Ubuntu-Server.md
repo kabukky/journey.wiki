@@ -88,7 +88,7 @@ Finally, we'll start our newly created Journey service with:
 And we're done! Journey is now running in the background and will be started automatically after a reboot, crash, etc.
 
 ### 4. Use Journey
-Visit your url (the one you provided in the "config.json", remember? Of course, you have to have it pointed to your Linux server) in your browser to see your new Journey blog in all its glory.
+Visit your url in your browser (the one you provided in the "config.json", remember? You have to point it to your Linux server of course). You'll be presented with your new Journey blog in all its glory.
 
 To create your admin account, visit:
 
