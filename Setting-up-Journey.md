@@ -75,13 +75,13 @@ Replace those files with your own as soon as possible and don't use them in prod
 
 **"Url"**
 
-This will change the url of your Journey blog. Change this to the host name the blog is supposed to be reachable under (e.g. "www.myblog.com").
+This will change the url of your Journey blog. Change this to the host name the blog is supposed to be reachable under (e.g. "http://www.myblog.com"). This can be a HTTP or HTTPS address.
 
 The "Url" setting is used to generate links to the blog (rss feeds and @blog.url helper).
 
 **"HttpsUrl"**
 
-This will change the *HTTPS* url of your Journey blog. Change this to the host name the blog is supposed to be reachable under (e.g. "www.myblog.com"). On a production server, this is usually set to the same value as Url. It will probably only differ when you do not use the standard HTTPS port (443).
+This will change the *HTTPS* url of your Journey blog. Change this to the host name the blog is supposed to be reachable under (e.g. "https://www.myblog.com"). On a production server, this is usually set to the same value as Url, but always an HTTPS address (the Url value could be either HTTP or HTTPS). It will probably only differ when you do not use the standard HTTPS port (443).
 
 The "HttpsUrl" setting is used to redirect incoming HTTP connections to HTTPS.
 
