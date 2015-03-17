@@ -41,7 +41,7 @@ Use your favorite text editor to edit the "config.json" file. We will be using n
 A short explanation:
 - The "HttpHostAndPort" and "HttpHostAndPort" settings will set the ports Journey is listening on. We changed them to the default HTTP and HTTPS ports.
 - "HttpsUsage" tells Journey how redirection to HTTPS should be handled. "AdminOnly" forces the admin area to be transmitted via HTTPS for security. The other settings are "None" (no HTTPS support) and "All" (all connections both to the admin area and to the blog are forced to HTTPS).
-- The "Url" setting will be used by Journey to generate links to your blog (e.g. in the rss feed). Can be an HTTP or HTTPS address.
+- The "Url" setting will be used by Journey to generate links to your blog (e.g. in the rss feed). This can be an HTTP or HTTPS address.
 - The "HttpsUrl" setting will be used to redirect incoming HTTP connections to HTTPS. This is almost always the same value as "Url" unless you are using a non-standard port for HTTPS.
 
 Ctrl + X will exit nano. Don't forget to save the file.
