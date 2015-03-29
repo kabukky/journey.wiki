@@ -8,3 +8,8 @@ If all of this doesn't help, you can always compile Journey from source to link 
 
 ### Starting Journey generates this error, but Journey seems to work fine: "UUID.State.init: address error: <nil>"
 This error stems from the [uuid package](https://github.com/twinj/uuid) Journey is using. In most cases, it can be safely ignored. Please open a new issue if Journey behaves strangely after showing you this error.
+
+### Starting Journey gives me this error: "Couldn't compile template 'index'. Is index.hbs missing?"
+Check if your theme folder is present. The default theme is Promenade, so there should be files in your-journey-path/content/themes/promenade.
+
+If not, download [Promenade](https://github.com/kabukky/promenade) and place the "promenade" folder into your-journey-path/content/themes/.
