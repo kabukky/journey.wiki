@@ -1,15 +1,24 @@
+## General
+### 1. What are the command-line argument for Journey?
+    -custom-path=/absolute/path/to/custom/folder
+
+Note that you need to copy the content folder from the journey directory to the custom path for this to work. The following files / folders will be read from / written to the custom path:
+    config.json
+    log.txt
+    content/
+
 ## Errors
-### Starting Journey gives me this error: "/lib/x86_64-linux-gnu/libc.so.6: version `GLIBC_2.14' not found (required by journey)"
+### 1. Starting Journey gives me this error: "/lib/x86_64-linux-gnu/libc.so.6: version `GLIBC_2.14' not found (required by journey)"
 Your Linux distribution ships with an older version of libc6. Try updating libc6.
 
 This may be tricky or not possible on Debian Wheezy stable. That's why there is a Journey [release package](https://github.com/kabukky/journey/releases) for Debian Wheezy 64 bit. You can also try that package on other 64 bit distributions.
 
 If all of this doesn't help, you can always compile Journey from source to link against your own version of libc6 (see [Building Journey from source](https://github.com/kabukky/journey/wiki/Building-Journey-from-source)).
 
-### Starting Journey generates this error, but Journey seems to work fine: "UUID.State.init: address error: <nil>"
+### 2. Starting Journey generates this error, but Journey seems to work fine: "UUID.State.init: address error: <nil>"
 This error stems from the [uuid package](https://github.com/twinj/uuid) Journey is using. In most cases, it can be safely ignored. Please open a new issue if Journey behaves strangely after showing you this error.
 
-### Starting Journey gives me this error: "Couldn't compile template 'index'. Is index.hbs missing?"
+### 3. Starting Journey gives me this error: "Couldn't compile template 'index'. Is index.hbs missing?"
 Check if your theme folder is present. The default theme is Promenade, so there should be files in your-journey-path/content/themes/promenade.
 
 If not, download [Promenade](https://github.com/kabukky/promenade) and place the "promenade" folder into your-journey-path/content/themes/.
