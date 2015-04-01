@@ -2,7 +2,9 @@
 ### 1. What are the command-line arguments for Journey?
 1. `-custom-path=/absolute/path/to/custom/folder`
 
-Note that you need to copy the content folder from the journey directory to the custom path for this to work. After specifying a custom path, the following files/folders will be read from the custom path:
+Note that you need to copy the theme folder from the journey directory to the custom path for this to work. So for the default theme (Promenade) you'd have to copy your-journey-folder/content/themes/promenade to /your/custom/path/content/themes/promenade.
+
+After specifying a custom path, the following files/folders will be read from the custom path:
 
     config.json
     log.txt
