@@ -27,3 +27,5 @@ Using Windows, run:
     type cert.pem sub.class1.server.ca.pem ca.pem > cert_combined.pem
 
 Now take "cert\_combined.pem" and "key\_unencrypted.pem", rename them to "cert.pem" and "key.pem", and place them in your-journey-folder/content/https/.
+
+That's it! Run Journey as you normally would and your StartSSL certificate will be used automatically.
