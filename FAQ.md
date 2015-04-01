@@ -1,8 +1,8 @@
 ## General
 ### 1. What are the command-line arguments for Journey?
-1. -custom-path=/absolute/path/to/custom/folder
+1. `-custom-path=/absolute/path/to/custom/folder`
 
-Note that you need to copy the content folder from the journey directory to the custom path for this to work. The following files / folders will be read from / written to the custom path:
+Note that you need to copy the content folder from the journey directory to the custom path for this to work. After specifying a custom path, the following files/folders will be read from the custom path:
 
     config.json
     log.txt
