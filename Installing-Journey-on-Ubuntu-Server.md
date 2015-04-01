@@ -96,7 +96,7 @@ To create your admin account, visit:
 
 and enter your details. Your browser will probably show you a warning/error about the certificate. This happens because Journey has generated its own certificate upon start up. You can add an exception to your browser if you wish.
 
-However, to make your blog accessible to all readers using https, you'll need to generate certificates via a trusted CA (certificate authority). A free one would be [StartSSL](https://www.startssl.com/).
+However, to make your blog accessible to all readers using https, you'll need to generate certificates via a trusted CA (certificate authority). A free one would be [StartSSL](https://www.startssl.com/). Head over to [Using a StartSSL Server Certificate with Journey](Using-a-StartSSL-Server-Certificate-with-Journey) for detailed instructions on how to set up a StartSSL server certificate.
 
 After you have acquired those, place the certificate and matching private key as "cert.pem" and "key.pem" in the content/https folder of your Journey installation (e.g. /home/youruser/journey/content/https), overwriting the old ones.
 
