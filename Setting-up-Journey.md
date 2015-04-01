@@ -73,6 +73,8 @@ If HTTPS is enabled and the cert.pem and cert.key files are not present in this 
 
 Replace those files with your own as soon as possible and don't use them in production.
 
+Head over to [Using a StartSSL Server Certificate with Journey](Using-a-StartSSL-Server-Certificate-with-Journey) for detailed instructions on how to set up a free and widely trusted server certificate that you can use in production.
+
 **"Url"**
 
 This will change the url of your Journey blog. Change this to the host name the blog is supposed to be reachable under (e.g. "http://www.myblog.com"). This can be a HTTP or HTTPS address.
