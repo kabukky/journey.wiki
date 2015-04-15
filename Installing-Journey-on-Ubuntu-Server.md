@@ -92,7 +92,7 @@ Visit your url in your browser (the one you provided in the "config.json", remem
 
 To create your admin account, visit:
 
-    https://yourblogurl/admin
+    https://yourblogurl/admin/
 
 and enter your details. Your browser will probably show you a warning/error about the certificate. This happens because Journey has generated its own certificate upon start up. You can add an exception to your browser if you wish.
 
