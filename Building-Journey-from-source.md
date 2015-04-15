@@ -1,4 +1,4 @@
-Prerequisites
+Prerequisites:
 - Install Go if it's not on your system already and set the correct GOPATH.
 - Install Git if it's not on your system already.
 
