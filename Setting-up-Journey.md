@@ -27,7 +27,7 @@ in your browser. You probably haven't written any blog posts to display yet. Let
 
 Open
 
-    http://127.0.0.1:8084/admin
+    http://127.0.0.1:8084/admin/
 
 in your browser. Fill out the information to create your Journey admin account. In the next step, log in using the user name and password you just provided.
 
