@@ -2,7 +2,7 @@
 ### 1. What are the command-line arguments for Journey?
 1. `-dev`
     - Puts Journey in development mode. Features of development mode are:
-        - Watch the theme directory for changes to the .hbs files. Upon change, reload the theme.
+        - The theme directory is watched for changes to the .hbs files. Upon change, Journey will reload the theme.
 2. `-custom-path=/absolute/path/to/custom/folder`
     - After specifying a custom path, the following files/folders will be read from the custom path: `config.json`, `log.txt`, `content/`
     - Note that you need to copy the theme folder from the journey directory to the custom path for this to work. So for the default theme (Promenade) you'd have to copy your-journey-folder/content/themes/promenade to /your/custom/path/content/themes/promenade.
