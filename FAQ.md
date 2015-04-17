@@ -1,14 +1,11 @@
 ## General
 ### 1. What are the command-line arguments for Journey?
-1. `-custom-path=/absolute/path/to/custom/folder`
-
-Note that you need to copy the theme folder from the journey directory to the custom path for this to work. So for the default theme (Promenade) you'd have to copy your-journey-folder/content/themes/promenade to /your/custom/path/content/themes/promenade.
-
-After specifying a custom path, the following files/folders will be read from the custom path:
-
-    config.json
-    log.txt
-    content/
+1. `-dev`
+    - Puts Journey in development mode. So far, features of development mode are:
+        - Watch the theme directory for changes to the .hbs files. Upon change, reload the theme.
+2. `-custom-path=/absolute/path/to/custom/folder`
+    - After specifying a custom path, the following files/folders will be read from the custom path: `config.json`, `log.txt`, `content/`
+    - Note that you need to copy the theme folder from the journey directory to the custom path for this to work. So for the default theme (Promenade) you'd have to copy your-journey-folder/content/themes/promenade to /your/custom/path/content/themes/promenade.
 
 ## Errors
 ### 1. Starting Journey gives me this error: "/lib/x86_64-linux-gnu/libc.so.6: version `GLIBC_2.14' not found (required by journey)"
