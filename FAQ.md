@@ -7,6 +7,10 @@
     - After specifying a custom path, the following files/folders will be read from the custom path: `config.json`, `log.txt`, `content/`
     - Note that you need to copy the theme folder from the journey directory to the custom path for this to work. So for the default theme (Promenade) you'd have to copy your-journey-folder/content/themes/promenade to /your/custom/path/content/themes/promenade.
 
+### 2. Are there any Docker images for Journey?
+
+Check out [journey-docker](https://github.com/aneshas/journey-docker) by [aneshas](https://github.com/aneshas).
+
 ## Errors
 ### 1. Starting Journey gives me this error: "/lib/x86_64-linux-gnu/libc.so.6: version `GLIBC_2.14' not found (required by journey)"
 Your Linux distribution ships with an older version of libc6. Try updating libc6.
