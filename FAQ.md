@@ -9,7 +9,7 @@
 
 ### 2. Are there any Docker images for Journey?
 
-Check out [journey-docker](https://github.com/aneshas/journey-docker) by [aneshas](https://github.com/aneshas).
+[aneshas](https://github.com/aneshas) is working on one. It's called [journey-docker](https://github.com/aneshas/journey-docker).
 
 ## Errors
 ### 1. Starting Journey gives me this error: "/lib/x86_64-linux-gnu/libc.so.6: version `GLIBC_2.14' not found (required by journey)"
