@@ -81,7 +81,7 @@ To get information out of Journey, you can use the following functions in your p
 
 ## Data Types Returned by Functions
 ### Post
-table
+table:
 ```
 { ["id"] = number, -- always an integer
 ["uuid"] = string,
@@ -97,7 +97,7 @@ table
 ```
 
 ### Author
-table
+table:
 ```
 { ["id"] = number, -- always an integer
 ["name"] = string,
@@ -112,7 +112,7 @@ table
 ```
 
 ### Tags
-table of tables
+table of tables:
 ```
 { { ["id"] = number, -- always an integer
 ["name"] = string,
@@ -120,7 +120,7 @@ table of tables
 ```
 
 ### Blog
-table
+table:
 ```
 { ["url"] = string,
 ["title"] = string,
