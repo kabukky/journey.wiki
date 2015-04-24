@@ -48,7 +48,7 @@ that line will now be rendered as:
 ## Loading External Modules
 To write complex plugins you probably want to import modules into your Lua script. It's a good idea to keep those modules in a sub folder of your plugin directory to make the plugin portable.
 
-To import Lua files from a sub folder, you need to add that folder to the package.path. To get the current directory of a Lua script at runtime, Journey plugins can use the `getCurrentDir()` function. Use it like so:
+To import Lua files from a sub folder, you need to add that folder to the package.path. To get the current directory of a Lua script at runtime, Journey plugins can use the `getCurrentDir()` function:
 
 ```
 -- Adding the directory of our module to the path.
