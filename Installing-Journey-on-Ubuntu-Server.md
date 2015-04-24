@@ -1,4 +1,4 @@
-### 1. Download and extract Journey
+## 1. Download and extract Journey
 Go to <https://github.com/kabukky/journey/releases> and copy the link to the latest Journey release package for your platform (linux-amd64 or linux-386 for Ubuntu Server). We will be using the linux-amd64 package in this tutorial.
 
 On the server, log in as your standard user (not root).
@@ -23,7 +23,7 @@ After that, change into the journey folder:
 
     cd journey
 
-### 2. Configure Journey
+## 2. Configure Journey
 Use your favorite text editor to edit the "config.json" file. We will be using nano in this example (if you don't have nano installed, run `sudo apt-get install nano`). To edit the file, run:
 
     nano config.json
@@ -46,7 +46,7 @@ A short explanation:
 
 Ctrl + X will exit nano. Don't forget to save the file.
 
-### 3. Create and run the Journey daemon
+## 3. Create and run the Journey daemon
 We will be using setcap to grant special privileges to the Journey executable. This will allow us to run Journey through our default user while still being able to bind to low ports (80 and 443, which only root can bind to).
 
 Install setcap by running:
@@ -104,7 +104,7 @@ After that, restart Journey to load the new certificates:
 
     sudo service journey restart
 
-### 5. Customize your blog
+## 5. Customize your blog
 The Promenade theme is included by default to make Journey work out of the box. However, it is only intended to be used on a one author, personal website.
 
 For a fully fledged, multiple author blog experience try the [Casper](https://github.com/TryGhost/Casper) theme from the makers of Ghost.
@@ -113,5 +113,5 @@ For a fully fledged, multiple author blog experience try the [Casper](https://gi
 
 After that, try [some other themes](http://marketplace.ghost.org/)! There's a whole world of Ghost themes out there. Find the one you like best.
 
-### 6. Write your own theme
+## 6. Write your own theme
 Finally, you can always write your own theme and use it with Journey. Start by visiting [http://themes.ghost.org](http://themes.ghost.org) and by reading one of the many tutorials that show you how to create a Ghost theme!
