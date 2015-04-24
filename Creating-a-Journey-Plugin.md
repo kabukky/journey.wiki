@@ -72,7 +72,7 @@ end
 ## Functions To Use
 To get information out of Journey, you can use the following functions in your plugin:
 - `getCurrentDir()`: Returns the directory of the current .lua file as a string.
-- `print(string)`: Prints its argument to the Journey log.
+- `print(argument)`: Prints its argument to the Journey log.
 - `getNumberOfPosts()`: Returns the number of posts attached to the currently rendering page as an integer.
 - `getPost(index)`: Returns the post at the given index. (index must be an integer equal to or smaller than the one returned by `getNumberOfPosts()`. Note: The index starts with 1, as that is the Lua way.)
 - `getAuthorForPost(index)`: Returns the author of the post at the given index. (index must be an integer equal to or smaller than the one returned by `getNumberOfPosts()`. Note: The index starts with 1, as that is the Lua way.)
