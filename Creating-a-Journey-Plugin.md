@@ -69,6 +69,15 @@ function bar()
 end
 ```
 
+## Functions To Use
+To get information out of Journey, you can use these functions in your plugin:
+- `getCurrentDir()`: Returns the directory of the current .lua file as a string.
+- `print(string)`: Prints its argument to the Journey log.
+- `getNumberOfPosts()`: Returns the number of posts attached to the currently rendering page as an integer.
+- `getPost(index)`: Returns the post at the given index. (Must be an integer equal to or smaller than the one returned by `getNumberOfPosts()`. Note: The index starts with 1, as that is the Lua way.)
+- `getAuthorForPost(index)`: Returns the author of the post at the given index. (Must be an integer equal to or smaller than the one returned by `getNumberOfPosts()`. Note: The index starts with 1, as that is the Lua way.)
+- `getTagsForPost`: Returns the tags of the post at the given index. (Must be an integer equal to or smaller than the one returned by `getNumberOfPosts()`. Note: The index starts with 1, as that is the Lua way.)
+- `getBlog`: Returns the data of the blog.
 
 ## Notes
 - If you'd like to use your custom helper as an if argument, you need your Lua function to return an empty string ("") for false, any other string (e.g. "t") for true.
