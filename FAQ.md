@@ -9,8 +9,11 @@
     - Note that you need to copy the theme folder from the journey directory to the custom path for this to work. So for the default theme (Promenade) you'd have to copy your-journey-folder/content/themes/promenade to /your/custom/path/content/themes/promenade.
 
 ### 2. Are there any Docker images for Journey?
-
 [aneshas](https://github.com/aneshas) is working on one. It's called [journey-docker](https://github.com/aneshas/journey-docker).
+
+### 3. What are plugins?
+Journey uses .lua files placed in your-journey-folder/content/plugins or any of its sub folders to execute custom helpers in theme templates.
+Refer to [Creating a Journey Plugin](Creating-a-Journey-Plugin) for more information.
 
 ## Errors
 ### 1. Starting Journey gives me this error: "/lib/x86_64-linux-gnu/libc.so.6: version `GLIBC_2.14' not found (required by journey)"
@@ -18,7 +21,7 @@ Your Linux distribution ships with an older version of libc6. Try updating libc6
 
 This may be tricky or not possible on Debian Wheezy stable. That's why there is a Journey [release package](https://github.com/kabukky/journey/releases) for Debian Wheezy 64 bit. You can also try that package on other 64 bit distributions.
 
-If all of this doesn't help, you can always compile Journey from source to link against your own version of libc6 (see [Building Journey from source](https://github.com/kabukky/journey/wiki/Building-Journey-from-source)).
+If all of this doesn't help, you can always compile Journey from source to link against your own version of libc6 (see [Building Journey from source](Building-Journey-from-source)).
 
 ### 2. Starting Journey generates this error, but Journey seems to work fine: "UUID.State.init: address error: <nil>"
 This error stems from the [uuid package](https://github.com/twinj/uuid) Journey is using. In most cases, it can be safely ignored. Please open a new issue if Journey behaves strangely after showing you this error.
