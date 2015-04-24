@@ -70,7 +70,7 @@ end
 ```
 
 ## Functions To Use
-To get information out of Journey, you can use these functions in your plugin:
+To get information out of Journey, you can use the following functions in your plugin:
 - `getCurrentDir()`: Returns the directory of the current .lua file as a string.
 - `print(string)`: Prints its argument to the Journey log.
 - `getNumberOfPosts()`: Returns the number of posts attached to the currently rendering page as an integer.
