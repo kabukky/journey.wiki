@@ -80,7 +80,58 @@ To get information out of Journey, you can use the following functions in your p
 - `getBlog()`: Returns the data of the blog.
 
 ## Data Types Returned by Functions
+### Post
+table
+```
+{ ["id"] = number, -- always an integer
+["uuid"] = string,
+["title"] = string,
+["slug"] = string,
+["markdown"] = string,
+["html"] = string,
+["isfeatured"] = boolean,
+["ispage"] = boolean,
+["ispublished"] = boolean,
+["date"] = number, -- date of publication as unix timestamp, always an integer
+["image"] = string }
+```
 
+### Author
+table
+```
+{ ["id"] = number, -- always an integer
+["name"] = string,
+["slug"] = string,
+["email"] = string,
+["image"] = string,
+["cover"] = string,
+["bio"] = string,
+["website"] = string,
+["location"] = string,
+["role"] = number, -- 1 = Administrator, 2 = Editor, 3 = Author, 4 = Owner, always an integer }
+```
+
+### Tags
+table of tables
+```
+{ { ["id"] = number, -- always an integer
+["name"] = string,
+["slug"] = string }, ... }
+```
+
+### Blog
+table
+```
+{ ["url"] = string,
+["title"] = string,
+["description"] = string,
+["logo"] = string,
+["cover"] = string,
+["assetpath"] = string,
+["postcount"] = number, -- always an integer
+["postsperpage"] = number, -- always an integer
+["activetheme"] = string }
+```
 
 ## Notes
 - If you'd like to use your custom helper as an if argument, your Lua function needs to return an empty string ("") for false, any other string (e.g. "t") for true.
