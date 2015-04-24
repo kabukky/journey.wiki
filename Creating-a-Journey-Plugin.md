@@ -54,14 +54,14 @@ To import Lua files from a sub folder, you need to add that folder to the packag
 -- Adding the directory of our module to the path.
 package.path = getCurrentDir() .. "/mymodule/?.lua;" .. package.path
 -- Loading our module.
-TM = require "mymodule"
+MM = require "mymodule"
 -- This function registers our plugin with Journey and tells it which helpers should be handled by the plugin.
 function register()
 	return {"foo", "bar"}
 end
 -- This function implements the foo helper and uses our module.
 function foo()
-	return TM.foo()
+	return MM.foo()
 end
 -- This function implements the bar helper.
 function bar()
