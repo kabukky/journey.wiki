@@ -34,11 +34,11 @@ Here's what you just did:
 - You created the `register` function which needs to return a table with the names of the helpers you want this Lua script to implement.
 - Then you created the `customheader` function which gets called every time an .hbs template with the `{{customheader}}` helper is rendered. That function needs to return a string. That string will replace the helper in the source of the rendered html page.
 
-Now restart Journey to load the plugin. Assuming that you have a theme with the following line in a .hbs file
+Now restart Journey to load the plugin. Assuming that you have a theme with the following line in a .hbs file:
 
     <h1>{{customheader}}</h1>
 
-that line will now be rendered as
+that line will now be rendered as:
 
     <h1>This is great!</h1>
 
