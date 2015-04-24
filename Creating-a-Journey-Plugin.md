@@ -75,9 +75,9 @@ To get information out of Journey, you can use the following functions in your p
 - `print(argument)`: Prints its argument to the Journey log.
 - `getNumberOfPosts()`: Returns the number of posts attached to the currently rendering page as an integer.
 - `getPost(index)`: Returns the [post](#post) at the given index. (index must be an integer equal to or smaller than the one returned by `getNumberOfPosts()`. Note: The index starts with 1, as that is the Lua way.)
-- `getAuthorForPost(index)`: Returns the author of the post at the given index. (index must be an integer equal to or smaller than the one returned by `getNumberOfPosts()`. Note: The index starts with 1, as that is the Lua way.)
-- `getTagsForPost(index)`: Returns the tags of the post at the given index. (index must be an integer equal to or smaller than the one returned by `getNumberOfPosts()`. Note: The index starts with 1, as that is the Lua way.)
-- `getBlog()`: Returns the data of the blog.
+- `getAuthorForPost(index)`: Returns the [author](#author) of the post at the given index. (index must be an integer equal to or smaller than the one returned by `getNumberOfPosts()`. Note: The index starts with 1, as that is the Lua way.)
+- `getTagsForPost(index)`: Returns the [tags](#tags) of the post at the given index. (index must be an integer equal to or smaller than the one returned by `getNumberOfPosts()`. Note: The index starts with 1, as that is the Lua way.)
+- `getBlog()`: Returns the [blog](#blog) data.
 
 ## Data Types Returned by Functions
 ### Post
