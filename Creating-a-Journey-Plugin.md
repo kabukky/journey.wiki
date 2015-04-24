@@ -16,14 +16,17 @@ However, once you write a plugin in Lua, put it your `/path/to/journey/content/p
 ## How to Write a Plugin
 Let's write a plugin that implements the `customheader` helper. A plugin only needs to implement two functions (`register` and a function with the name of the helper) to be fully operational.
 
-Create a new file in `/path/to/journey/content/plugins` and name it `customheader.lua`.
+Create a new directory named `headerplugin` in `/path/to/journey/content/plugins`.
+
+Create a new file in `/path/to/journey/content/plugins/headerplugin` and name it `customheader.lua`.
 
 Paste in the following code
 ```
+-- This function registers our plugin with Journey and tells it which helpers should be handled by the plugin.
 function register()
 	return {"customheader"}
 end
-
+-- This function gets called every time Journey needs the customheader helper.
 function customheader()
 	return "This is great!"
 end
@@ -41,6 +44,31 @@ Now restart Journey to load the plugin. Assuming that you have a theme with the 
 that line will now be rendered as:
 
     <h1>This is great!</h1>
+
+## Loading External Modules
+To write complex plugins you probably want to import modules into your Lua script. It's a good idea to keep those modules in a sub folder of your plugin directory to make the plugin portable.
+
+To import Lua files from a sub folder, you need to add that folder to the package.path. To get the current directory of a Lua script at runtime, Journey plugins can use the `getCurrentDir()` function. Use it like so:
+
+```
+-- Adding the directory of our module to the path.
+package.path = getCurrentDir() .. "/mymodule/?.lua;" .. package.path
+-- Loading our module.
+TM = require "mymodule"
+-- This function registers our plugin with Journey and tells it which helpers should be handled by the plugin.
+function register()
+	return {"foo", "bar"}
+end
+-- This function implements the foo helper and uses our module.
+function foo()
+	return TM.foo()
+end
+-- This function implements the bar helper.
+function bar()
+	return "bar!"
+end
+```
+
 
 ## Notes
 - If you'd like to use your custom helper as an if argument, you need your Lua function to return an empty string ("") for false, any other string (e.g. "t") for true.
