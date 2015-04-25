@@ -69,7 +69,7 @@ When HTTPS is enabled ("HttpsUsage" is not set to "None"), you have to provide f
 
 Those files have to be placed in the content/https folder (e.g. /home/youruser/journey/content/https) as cert.pem and key.pem.
 
-If HTTPS is enabled and the cert.pem and cert.key files are not present in this directory, the application will generate new cert.pem and cert.key files upon startup.
+If HTTPS is enabled and the cert.pem and cert.key files are not present in this directory, Journey will generate new cert.pem and cert.key files upon startup.
 
 Replace those files with your own as soon as possible and don't use them in production.
 
