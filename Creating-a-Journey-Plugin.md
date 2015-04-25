@@ -98,6 +98,7 @@ To get information out of Journey, you can use the following functions in your p
 - `getAuthorForPost(index)`: Returns the [author](#author) of the post at the given index. (index must be an integer equal to or smaller than the one returned by `getNumberOfPosts()`. Note: The index starts with 1, as that is the Lua way.)
 - `getTagsForPost(index)`: Returns the [tags](#tags) of the post at the given index. (index must be an integer equal to or smaller than the one returned by `getNumberOfPosts()`. Note: The index starts with 1, as that is the Lua way.)
 - `getBlog()`: Returns the [blog](#blog) data.
+- `getArguments()`: Returns the [arguments](#arguments) attached to the helper.
 
 ## Data Types Returned by Functions
 ### Post
@@ -151,6 +152,13 @@ table:
 ["postcount"] = number, -- always an integer
 ["postsperpage"] = number, -- always an integer
 ["activetheme"] = string }
+```
+
+### Arguments
+table:
+```
+{ string = string,     -- e.g. if the helper was {{test absolute="true"}}, this would be "absolute" = "true"
+string = string, ... } -- (quotation marks around the second part are ignored)
 ```
 
 ## Notes
