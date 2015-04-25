@@ -31,3 +31,6 @@ This error stems from the [uuid package](https://github.com/twinj/uuid) Journey 
 Check if your theme folder is present. The default theme is Promenade, so there should be files in your-journey-path/content/themes/promenade.
 
 If not, download [Promenade](https://github.com/kabukky/promenade) and place the "promenade" folder into your-journey-path/content/themes/.
+
+### 4. Clicking on the "About" or "Projects" links shows me "sql: no rows in result set" or a 404.
+yourblog.url/about and yourblog.url/projects need to be set up by yourself (if you'd like to use the links in the default theme). Do that by creating a new post in the admin area, give it the title "Projects" (or "About", both without the quotation marks) and make it a static page in the options.
