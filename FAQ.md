@@ -3,6 +3,7 @@
 1. `-dev`
     - Puts Journey in development mode. Features of development mode are:
         - The theme directory is watched for changes to the .hbs files. Upon change, Journey will reload the theme.
+        - The plugins directory is watched for changes to the .lua files. Upon change, Journey will reload the plugins.
         - The log will be output to the console instead of `log.txt`.
 2. `-custom-path=/absolute/path/to/custom/folder`
     - After specifying a custom path, the following files/folders will be read from the custom path: `config.json`, `log.txt`, `content/`
