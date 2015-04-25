@@ -9,7 +9,7 @@ The `customheader` helper is not part of the standard repertoire of Journey. The
 
     <h1></h1>
 
-However, once you write a plugin in Lua, put it your `/path/to/journey/content/plugins` directory, and register it as the `customheader` helper, the above line could look like this:
+However, once you write a plugin in Lua, put it in your `/path/to/journey/content/plugins` directory, and register it as the `customheader` helper, the above line could look like this:
 
     <h1>The string your Lua script returns from its customheader function</h1>
 
