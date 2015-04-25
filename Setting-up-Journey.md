@@ -96,5 +96,7 @@ For a fully fledged, multiple author blog experience try the [Casper](https://gi
 
 After that, try [some other themes](http://marketplace.ghost.org/)! There's a whole world of Ghost themes out there. Find the one you like best.
 
-## 4. Write your own theme
+## 4. Write your own theme or plugin
 Finally, you can always write your own theme and use it with Journey. Start by visiting [http://themes.ghost.org](http://themes.ghost.org) and by reading one of the many tutorials that show you how to create a Ghost theme!
+
+If you're interested in writing a plugin, head over to [Creating a Journey Plugin](https://github.com/kabukky/journey/wiki/Creating-a-Journey-Plugin)!
