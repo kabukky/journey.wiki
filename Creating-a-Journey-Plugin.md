@@ -14,7 +14,17 @@ However, once you write a plugin in Lua, put it your `/path/to/journey/content/p
     <h1>The string your Lua script returns from its customheader function</h1>
 
 ## How to Write a Plugin
-Let's write a plugin that implements the `customheader` helper. A plugin only needs to implement two functions (`register` and a function with the name of the helper) to be fully operational.
+Let's write a plugin that implements the `customheader` helper. A plugin only needs to implement two functions to be fully operational:
+
+    register()
+
+which needs to return a table of strings and 
+
+    helpername()
+
+which needs to return a string. `helpername` needs to be replaced with the name of the helper you'd like to implement. `customheader` in this case.
+
+Let's start:
 
 Create a new directory named `headerplugin` in `/path/to/journey/content/plugins`.
 
