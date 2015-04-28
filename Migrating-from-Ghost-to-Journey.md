@@ -8,4 +8,4 @@ It's a simple five step process:
 4. Start Journey. Your Ghost database will be converted to `journey.db`.
 5. Log into the Journey admin interface with your Ghost credentials (remember to use your user name, not you email as you do with Ghost). Under Settings, change the theme to the one you used with Ghost.
 
-NOTE: You cannot share the same database between Journey and Ghost. As Journey will convert some crucial database columns such as dates to its own format.
+NOTE: Once you've converted your database with Journey, you cannot use it with Ghost anymore. Always keep a backup of your Ghost database!
