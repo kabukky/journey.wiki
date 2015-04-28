@@ -16,6 +16,9 @@
 Journey uses .lua files placed in your-journey-folder/content/plugins or any of its sub folders to execute custom helpers in theme templates.
 Refer to [Creating a Journey Plugin](Creating-a-Journey-Plugin) for more information.
 
+### 4. Can I use my existing Ghost data with Journey?
+Yes! You can migrate your Ghost blog to Journey easily. Refer to [Migrating from Ghost to Journey](Migrating-from-Ghost-to-Journey) for more information.
+
 ## Errors
 ### 1. Starting Journey gives me this error: "/lib/x86_64-linux-gnu/libc.so.6: version `GLIBC_2.14' not found (required by journey)"
 Your Linux distribution ships with an older version of libc6. Try updating libc6.
