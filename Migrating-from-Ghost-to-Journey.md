@@ -2,7 +2,8 @@ You can use your existing Ghost data with Journey if you'd like to!
 
 It's a simple five step process:
 
-1. Copy your `ghost.db` (or `ghost-dev.db`, depending on which one you want to convert) from `ghost/content/data` to `journey/content/data`. Make sure there is **no** `journey.db` in `journey/content/data` or your Ghost database won't be converted.
+1. Copy your `ghost.db` (or `ghost-dev.db`, depending on which one you want to convert) from `ghost/content/data` to `journey/content/data`.
+    - Make sure there is **no** `journey.db` in `journey/content/data` or your Ghost database won't be converted.
 2. Copy all folders from `ghost/content/images` to `journey/content/images`.
 3. Copy all folders from `ghost/content/themes` to `journey/content/themes`.
 4. Start Journey. Your Ghost database will be converted to `journey.db`.
