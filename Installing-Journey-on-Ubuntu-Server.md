@@ -53,7 +53,7 @@ Install setcap by running:
 
     sudo apt-get install libcap2-bin
 
-After that, we'll create a new upstart script. Upstart is the Ubuntu init daemon that starts and supervises tasks on the system. It'll start Journey after a reboot and keep it running. However, it is slowly being replaced by systemd. If your Linux distribution ships without upstart, you can use a multitude of alternatives including systemd, restartd, supervise (daemontools), monit, supervisord, or write an init script and place it in /etc/init.d.
+After that, we'll create a new upstart script. Upstart is the Ubuntu init daemon that starts and supervises tasks on the system. It'll start Journey after a reboot and keep it running. However, it is slowly being replaced by [systemd](Creating-a-Journey-service-using-systemd). If your Linux distribution ships without upstart, you can use a multitude of alternatives including [systemd](Creating-a-Journey-service-using-systemd), restartd, supervise (daemontools), monit, supervisord, or write an init script and place it in /etc/init.d.
 
 Here's how you create the upstart script. Again, using nano as the editor:
 
