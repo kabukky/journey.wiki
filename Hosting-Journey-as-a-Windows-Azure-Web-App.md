@@ -9,7 +9,7 @@ Your web app is now being created. After that's done, click on it in your portal
 
 ## 2. Downloading and extracting Journey
 
-**NOTE:** To make the following steps easier, you should log into the Kudu console of your Web App which let's you paste into the console, edit files, use tab completion, and much more. Do that by visiting `https://<yoursite>.scm.azurewebsites.net` and logging in with your Azure credentials. Then go to "Debug Console"->"CMD" and change into `D:\home\site\wwwroot` with `cd site\wwwroot` or by clicking on the folders in the directory structure above the console.
+**NOTE:** To make the following steps easier, you should log into the Kudu console of your Web App which lets you paste into the console, edit files, use tab completion, and much more. Do that by visiting `https://<yoursite>.scm.azurewebsites.net` and logging in with your Azure credentials. Then go to "Debug Console"->"CMD" and change into `D:\home\site\wwwroot` with `cd site\wwwroot` or by clicking on the folders in the directory structure above the console.
 
 If you can't or won't use the Kudu console, you may stay on the Azure Portal. On your newly created Web App page, scroll down to the "Operations" section and click on "Console".
 
