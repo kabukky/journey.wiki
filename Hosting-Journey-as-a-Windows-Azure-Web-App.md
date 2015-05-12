@@ -68,5 +68,25 @@ You could use Kudu (see above) to create and edit the file or simply download th
 
 in `D:\home\site\wwwroot` to save the content of that Gist to `Web.Config`.
 
-And that's it! You can now browse to `http://<yoursite>.azurewebsites.net` and see Journey in action.
+### 5. Use Journey
+Visit `http://<yoursite>.azurewebsites.net` in your browser. You'll be presented with your new Journey blog in all its glory.
 
+To create your admin account, visit
+
+    https://<yoursite>.azurewebsites.net/admin/
+
+and enter your details. Remember to always use HTTPS when logging into the Journey admin panel or your credentials will be transferred in clear text.
+
+## 6. Customize your blog
+The Promenade theme is included by default to make Journey work out of the box. However, it is only intended to be used on a one author, personal website.
+
+For a fully fledged blog experience try the [Casper](https://github.com/TryGhost/Casper) theme from the makers of Ghost.
+
+[Download it](https://github.com/TryGhost/Casper/releases) and place the Casper directory in the content/themes folder of your Journey installation (`D:\home\site\wwwroot\journey\content\themes`). Then select Casper in your admin panel under Settings/Blog.
+
+After that, try [some other themes](http://marketplace.ghost.org/)! There's a whole world of Ghost themes out there. Find the one you like best.
+
+## 7. Write your own theme or plugin
+Finally, you can always write your own theme and use it with Journey. Start by visiting [http://themes.ghost.org](http://themes.ghost.org) and by reading one of the many tutorials that show you how to create a Ghost theme!
+
+If you're interested in writing a plugin, head over to [Creating a Journey Plugin](https://github.com/kabukky/journey/wiki/Creating-a-Journey-Plugin)!
