@@ -1,7 +1,7 @@
 ## General
 ### 1. What are the command-line arguments for Journey?
 1. `-log=path/to/log.txt`
-    - Lets Journey log its output to the specified file instead of the console.
+    - Lets Journey output its log to the specified file instead of the console.
 2. `-dev`
     - Puts Journey in development mode. Features of development mode are:
         - The theme directory is watched for changes to the .hbs files. Upon change, Journey will reload the theme.
