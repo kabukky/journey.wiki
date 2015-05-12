@@ -15,7 +15,7 @@
     - Will override the port used for the HTTPS server as set in the `config.json`. Example: `-http-port=8081`
 
 ### 2. Can I use Journey as a Windows Azure Web App?
-Yes! Refer to [Hosting Journey as a Windows Azure Web App](Hosting-Journey-as-a-Windows-Azure-Web-Appn) for more information.
+Yes! Refer to [Hosting Journey as a Windows Azure Web App](Hosting-Journey-as-a-Windows-Azure-Web-App) for more information.
 
 ### 3. Are there any Docker images for Journey?
 [aneshas](https://github.com/aneshas) is working on one. It's called [journey-docker](https://github.com/aneshas/journey-docker).
