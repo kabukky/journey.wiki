@@ -27,6 +27,10 @@ to extract the zip file. Finally, rename the extracted folder to "journey" by ru
 
     rename journey-windows-386 journey
 
+You may now delete the zip file:
+
+    rm journey-windows-386.zip
+
 ## 3. Configure Journey
 Now you need to edit Journey's `config.json` file which is located under `D:\home\site\wwwroot\journey\config.json`. We will use Kudu (see above) for that.
 
