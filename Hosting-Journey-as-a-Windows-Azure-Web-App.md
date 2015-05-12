@@ -8,11 +8,12 @@ Click on "+ NEW" in the bottom left corner. Then click in "Web + Mobile" -> "Web
 Your web app is now being created. After that's done, click on it in your portal "Home" page.
 
 ## 2. Downloading and extracting Journey
-On your Web App page, scroll down to the "Operations" section and click on "Console".
 
-**NOTE:** To make the following steps easier for yourself, You should log into the Kudu console for your Web App. Do that by visiting `https://<yoursite>.scm.azurewebsites.net` and logging in with your Azure credentials. Then go to "Debug Console"->"CMD" and change into `D:\home\site\wwwroot` with `cd site\wwwroot`.
+**NOTE:** To make the following steps easier, you should log into the Kudu console for your Web App which let's you paste into the console, edit files, use tab completion, and much more. Do that by visiting `https://<yoursite>.scm.azurewebsites.net` and logging in with your Azure credentials. Then go to "Debug Console"->"CMD" and change into `D:\home\site\wwwroot` with `cd site\wwwroot`.
 
-You will be presented with console access to your web app. In the following, we will assume the console started in the `D:\home\site\wwwroot` directory.
+If you can't or won't use the Kudu console, you may stay on the Azure Portal. On your newly created Web App page, scroll down to the "Operations" section and click on "Console".
+
+You will be presented with console access to your web app. In the following, we will assume the console is in the `D:\home\site\wwwroot` directory.
 
 Go to the Journey releases page and look up the link to the latest "journey-windows-386.zip". Let's assume the link goes to `https://github.com/kabukky/journey/releases/download/v0.1.9/journey-windows-386.zip`. In the web app console, run
 
@@ -27,7 +28,7 @@ to extract the zip file. Finally, rename the extracted folder to "journey" by ru
     rename journey-windows-386 journey
 
 ## 3. Configuring Journey
-Bla.
+
 
 ## 4. Configuring the Web App
 You have to create a `Web.Config` file in `D:\home\site\wwwroot` that will tell our Web App to use Journey. It has to have this content:
@@ -45,9 +46,7 @@ You have to create a `Web.Config` file in `D:\home\site\wwwroot` that will tell 
     </system.webServer>
 </configuration>
 ```
-There are different ways of getting files on to your Web App instance, including Kudu or git.
-
-As a convenience, I provided a [Gist](https://gist.github.com/kabukky/679fe447e5114d94f6de) that you can download in the Azure Console without uploading anything. Simply run
+You could use Kudu (see above) to create and edit the file or simply download the [Gist](https://gist.github.com/kabukky/679fe447e5114d94f6de) that I provided as a convenience. Simply run
 
     curl -L http://bit.ly/1bMqG0X --output Web.Config
 
