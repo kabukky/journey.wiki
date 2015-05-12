@@ -7,7 +7,7 @@ Click on "+ NEW" in the bottom left corner. Then click in "Web + Mobile" -> "Web
 
 Your web app is now being created. After that's done, click on it in your portal "Home" page.
 
-## 2. Downloading and extracting Journey
+## 2. Download and extract Journey
 
 **NOTE:** To make the following steps easier, you should log into the Kudu console of your Web App which lets you paste into the console, edit files, use tab completion, and much more. Do that by visiting `https://<yoursite>.scm.azurewebsites.net` and logging in with your Azure credentials. Then go to "Debug Console"->"CMD" and change into `D:\home\site\wwwroot` with `cd site\wwwroot` or by clicking on the folders in the directory structure above the console.
 
@@ -27,7 +27,7 @@ to extract the zip file. Finally, rename the extracted folder to "journey" by ru
 
     rename journey-windows-386 journey
 
-## 3. Configuring Journey
+## 3. Configure Journey
 Now you need to edit Journey's `config.json` file which is located under `D:\home\site\wwwroot\journey\config.json`. We will use Kudu (see above) for that.
 
 In the console, navigate to `D:\home\site\wwwroot\journey` and click on the pencil ("Edit") icon next to the `config.json` file in the directory structure above your console.
@@ -46,7 +46,7 @@ then save the file.
 
 **NOTE:** `"HttpsUsage"` needs to remain as `"None"` as HTTPS is handled by Azure, not Journey. If you'd like your blog to be served over HTTPS, you should set `"Url"` to `"https://<yoursite>.azurewebsites.net"` as well. To enforce HTTPS for your Azure Web App, see the section "Enforce HTTPS on your web app" on [this site](http://azure.microsoft.com/en-in/documentation/articles/web-sites-configure-ssl-certificate/).
 
-## 4. Configuring the Web App
+## 4. Configure the Web App
 You have to create a `D:\home\site\wwwroot\Web.Config` file that will tell our Web App to use Journey. It has to have this content:
 ```
 <?xml version="1.0" encoding="UTF-8"?>
