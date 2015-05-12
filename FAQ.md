@@ -1,13 +1,18 @@
 ## General
 ### 1. What are the command-line arguments for Journey?
-1. `-dev`
+1. `-log=path/to/log.txt`
+    - Lets Journey log its output to the specified file instead of the console.
+2. `-dev`
     - Puts Journey in development mode. Features of development mode are:
         - The theme directory is watched for changes to the .hbs files. Upon change, Journey will reload the theme.
         - The plugins directory is watched for changes to the .lua files. Upon change, Journey will reload the plugins.
-        - The log will be output to the console instead of `log.txt`.
-2. `-custom-path=/absolute/path/to/custom/folder`
+3. `-custom-path=/absolute/path/to/custom/folder`
     - After specifying a custom path, the following files/folders will be read from the custom path: `config.json`, `log.txt`, `content/`
     - Note that you need to copy the theme folder from the journey directory to the custom path for this to work. So for the default theme (Promenade) you'd have to copy your-journey-folder/content/themes/promenade to /your/custom/path/content/themes/promenade.
+4. `-http-port=portnumber`
+    - Will override the port used for the HTTP server as set in the `config.json`. Example: `-http-port=8080`
+5. `-https-port=portnumber`
+    - Will override the port used for the HTTPS server as set in the `config.json`. Example: `-http-port=8081`
 
 ### 2. Are there any Docker images for Journey?
 [aneshas](https://github.com/aneshas) is working on one. It's called [journey-docker](https://github.com/aneshas/journey-docker).
