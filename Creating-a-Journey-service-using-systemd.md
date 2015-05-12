@@ -24,7 +24,7 @@ Description=Job that runs the Journey daemon
 
 [Service]
 ExecStartPre=/sbin/setcap 'cap_net_bind_service=+ep' /home/youruser/journey/journey
-ExecStart=/bin/su - youruser -c "/home/youruser/journey/journey"
+ExecStart=/bin/su - youruser -c "/home/youruser/journey/journey -log=/home/youruser/journey/log.txt"
 
 [Install]
 WantedBy=multi-user.target
