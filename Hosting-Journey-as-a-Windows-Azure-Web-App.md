@@ -10,6 +10,8 @@ Your web app is now being created. After that's done, click on it in your portal
 ## 2. Downloading and extracting Journey
 On your Web App page, scroll down to the "Operations" section and click on "Console".
 
+**NOTE:** To make the following steps easier for yourself, You should log into the Kudu console for your Web App. Do that by visiting `https://<yoursite>.scm.azurewebsites.net` and logging in with your Azure credentials. Then go to "Debug Console"->"CMD" and change into `D:\home\site\wwwroot` with `cd site\wwwroot`.
+
 You will be presented with console access to your web app. In the following, we will assume the console started in the `D:\home\site\wwwroot` directory.
 
 Go to the Journey releases page and look up the link to the latest "journey-windows-386.zip". Let's assume the link goes to `https://github.com/kabukky/journey/releases/download/v0.1.9/journey-windows-386.zip`. In the web app console, run
