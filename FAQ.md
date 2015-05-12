@@ -14,14 +14,17 @@
 5. `-https-port=portnumber`
     - Will override the port used for the HTTPS server as set in the `config.json`. Example: `-http-port=8081`
 
-### 2. Are there any Docker images for Journey?
+### 2. Can I use Journey as a Windows Azure Web App?
+Yes! Refer to [Hosting Journey as a Windows Azure Web App](Hosting-Journey-as-a-Windows-Azure-Web-Appn) for more information.
+
+### 3. Are there any Docker images for Journey?
 [aneshas](https://github.com/aneshas) is working on one. It's called [journey-docker](https://github.com/aneshas/journey-docker).
 
-### 3. What are plugins?
+### 4. What are plugins?
 Journey uses .lua files placed in your-journey-folder/content/plugins or any of its sub folders to execute custom helpers in theme templates.
 Refer to [Creating a Journey Plugin](Creating-a-Journey-Plugin) for more information.
 
-### 4. Can I use my existing Ghost data with Journey?
+### 5. Can I use my existing Ghost data with Journey?
 Yes! You can migrate your Ghost blog to Journey easily. Refer to [Migrating from Ghost to Journey](Migrating-from-Ghost-to-Journey) for more information.
 
 ## Errors
