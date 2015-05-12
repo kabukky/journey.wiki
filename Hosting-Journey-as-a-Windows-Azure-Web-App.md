@@ -3,7 +3,7 @@ Log into the [Azure Portal](https://portal.azure.com).
 
 Click on "+ NEW" in the bottom left corner. Then click in "Web + Mobile" -> "Web App" and fill out the form.
 
-**NOTE:** In the following I will assume you are using the "Free" plan and therefore have to use the 32 bit version of Journey. You may try to change to 64 bit if you are using a paid plan.
+**NOTE:** In the following I will assume you are using the "Free" plan and therefore have to use the 32 bit version of Journey. You may try changing to 64 bit if you are using a paid plan.
 
 Your web app is now being created. After that's done, click on it in your portal "Home" page.
 
