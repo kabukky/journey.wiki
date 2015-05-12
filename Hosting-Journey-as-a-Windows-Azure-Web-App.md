@@ -34,7 +34,7 @@ You may now delete the zip file:
 ## 3. Configure Journey
 Now you need to edit Journey's `config.json` file which is located under `D:\home\site\wwwroot\journey\config.json`. We will use Kudu (see above) for that.
 
-In the console, navigate to `D:\home\site\wwwroot\journey` and click on the pencil ("Edit") icon next to the `config.json` file in the directory structure above your console.
+In the Kudu console, navigate to `D:\home\site\wwwroot\journey` and click on the pencil ("Edit") icon next to the `config.json` file in the directory structure above your console.
 
 Change the text to reflect the following (replace every occurrence of `<yoursite>` with the name of your Azure Web App)
 ```
@@ -86,7 +86,11 @@ The Promenade theme is included by default to make Journey work out of the box. 
 
 For a fully fledged blog experience try the [Casper](https://github.com/TryGhost/Casper) theme from the makers of Ghost.
 
-[Download it](https://github.com/TryGhost/Casper/releases) and place the Casper directory in the content/themes folder of your Journey installation (`D:\home\site\wwwroot\journey\content\themes`). Then select Casper in your admin panel under Settings/Blog.
+[Download it](https://github.com/TryGhost/Casper/releases), then use the Kudu onsole to navigate to `D:\home\site\wwwroot\journey\content\themes`. Drag and drop the Casper zip file you just downloaded into right side of the file structure above the console.
+
+This will create a Casper folder with the contents of the zip file. No unzipping! Isn't Kudu great? :)
+
+Go to your admin panel (`https://<yoursite>.azurewebsites.net/admin/`) and select the Casper theme under Settings/Blog.
 
 After that, try [some other themes](http://marketplace.ghost.org/)! There's a whole world of Ghost themes out there. Find the one you like best.
 
