@@ -86,7 +86,7 @@ The Promenade theme is included by default to make Journey work out of the box. 
 
 For a fully fledged blog experience try the [Casper](https://github.com/TryGhost/Casper) theme from the makers of Ghost.
 
-[Download it](https://github.com/TryGhost/Casper/releases), then use the Kudu console to navigate to `D:\home\site\wwwroot\journey\content\themes`. Drag and drop the Casper zip file you just downloaded into right side of the file structure above the console.
+[Download it](https://github.com/TryGhost/Casper/releases), then use the Kudu console to navigate to `D:\home\site\wwwroot\journey\content\themes`. Drag and drop the Casper zip file you just downloaded into the directory structure above the console.
 
 This will create a Casper folder with the contents of the zip file. No unzipping! Isn't Kudu great? :)
 
