@@ -51,7 +51,7 @@ then save the file.
 **NOTE:** `"HttpsUsage"` needs to remain as `"None"` as HTTPS is handled by Azure, not Journey. If you'd like your blog to be served over HTTPS, you should set `"Url"` to `"https://<yoursite>.azurewebsites.net"` as well. To enforce HTTPS for your Azure Web App, see the section "Enforce HTTPS on your web app" on [this site](http://azure.microsoft.com/en-in/documentation/articles/web-sites-configure-ssl-certificate/).
 
 ## 4. Configure the Web App
-You have to create a `D:\home\site\wwwroot\Web.Config` file that will tell our Web App to use Journey. It has to have this content:
+Next, you have to create a `D:\home\site\wwwroot\Web.Config` file that will tell your Web App to use Journey. It has to have this content:
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <configuration>
