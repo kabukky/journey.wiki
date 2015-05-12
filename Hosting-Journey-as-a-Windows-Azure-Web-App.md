@@ -62,7 +62,7 @@ You have to create a `D:\home\site\wwwroot\Web.Config` file that will tell our W
     </system.webServer>
 </configuration>
 ```
-You could use Kudu (see above) to create and edit the file or simply download the [Gist](https://gist.github.com/kabukky/679fe447e5114d94f6de) that I provided as a convenience. Simply run
+You could use Kudu (see above) to create and edit the file OR you could simply download the [Gist](https://gist.github.com/kabukky/679fe447e5114d94f6de) that I provided as a convenience. To do that, run
 
     curl -L http://bit.ly/1bMqG0X --output Web.Config
 
