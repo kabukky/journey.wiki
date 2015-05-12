@@ -76,7 +76,7 @@ Paste in the following text (and replace every occurrence of "youruser" with you
     	setcap 'cap_net_bind_service=+ep' /home/youruser/journey/journey
     end script
     
-    exec su - youruser -c "/home/youruser/journey/journey"
+    exec su - youruser -c "/home/youruser/journey/journey -log=/home/youruser/journey/log.txt"
     
 
 Ctrl + X will exit nano. Don't forget to save the file. Note that this example assumes your journey executable is located in your home directory in a folder named "journey".
