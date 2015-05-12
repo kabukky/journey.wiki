@@ -9,7 +9,7 @@ Your web app is now being created. After that's done, click on it in your portal
 
 ## 2. Downloading and extracting Journey
 
-**NOTE:** To make the following steps easier, you should log into the Kudu console for your Web App which let's you paste into the console, edit files, use tab completion, and much more. Do that by visiting `https://<yoursite>.scm.azurewebsites.net` and logging in with your Azure credentials. Then go to "Debug Console"->"CMD" and change into `D:\home\site\wwwroot` with `cd site\wwwroot`.
+**NOTE:** To make the following steps easier, you should log into the Kudu console of your Web App which let's you paste into the console, edit files, use tab completion, and much more. Do that by visiting `https://<yoursite>.scm.azurewebsites.net` and logging in with your Azure credentials. Then go to "Debug Console"->"CMD" and change into `D:\home\site\wwwroot` with `cd site\wwwroot` or by clicking on the folders in the directory structure above the console.
 
 If you can't or won't use the Kudu console, you may stay on the Azure Portal. On your newly created Web App page, scroll down to the "Operations" section and click on "Console".
 
@@ -28,10 +28,26 @@ to extract the zip file. Finally, rename the extracted folder to "journey" by ru
     rename journey-windows-386 journey
 
 ## 3. Configuring Journey
+Now you need to edit Journey's `config.json` file which is located under `D:\home\site\wwwroot\journey\config.json`. We will use Kudu (see above) for that.
 
+In the console, navigate to `D:\home\site\wwwroot\journey` and click on the pencil ("Edit") icon next to the `config.json` file in the directory structure above your console.
+
+Change the text to reflect the following (replace every occurrence of `<yoursite>` with the name of your Azure Web App)
+```
+{
+	"HttpHostAndPort":":8084",
+	"HttpsHostAndPort":":8085",
+	"HttpsUsage":"None",
+	"Url":"http://<yoursite>.azurewebsites.net",
+	"HttpsUrl":"https://<yoursite>.azurewebsites.net"
+}
+```
+then save the file.
+
+**NOTE:** `"HttpsUsage"` needs to remain as `"None"` as HTTPS is handled by Azure, not Journey. If you'd like your blog to be served over HTTPS, you should set `"Url"` to `"https://<yoursite>.azurewebsites.net"` as well. To enforce HTTPS for your Azure Web App, see section "Enforce HTTPS on your web app" [on this site](http://azure.microsoft.com/en-in/documentation/articles/web-sites-configure-ssl-certificate/).
 
 ## 4. Configuring the Web App
-You have to create a `Web.Config` file in `D:\home\site\wwwroot` that will tell our Web App to use Journey. It has to have this content:
+You have to create a `D:\home\site\wwwroot\Web.Config` file that will tell our Web App to use Journey. It has to have this content:
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <configuration>
@@ -52,4 +68,5 @@ You could use Kudu (see above) to create and edit the file or simply download th
 
 in `D:\home\site\wwwroot` to save the content of that Gist to `Web.Config`.
 
-And that's it! You can now browse to your Azure URL and see Journey in action.
+And that's it! You can now browse to `http://<yoursite>.azurewebsites.net` and see Journey in action.
+
