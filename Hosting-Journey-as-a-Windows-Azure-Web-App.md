@@ -3,8 +3,6 @@ Log into the [Azure Portal](https://portal.azure.com).
 
 Click on "+ NEW" in the bottom left corner. Then click in "Web + Mobile" -> "Web App" and fill out the form.
 
-**NOTE:** In the following I will assume you are using the "Free" plan and therefore have to use the 32 bit version of Journey. You may try changing to 64 bit if you are using a paid plan.
-
 Your web app is now being created. After that's done, click on it in your portal "Home" page.
 
 ## 2. Download and extract Journey
@@ -15,7 +13,7 @@ If you can't or won't use the Kudu console, you may stay on the Azure Portal. On
 
 You will be presented with console access to your web app. In the following, we will assume the console is in the `D:\home\site\wwwroot` directory.
 
-Go to the Journey releases page and look up the link to the latest "journey-windows-386.zip" (the 32 bit version for Windows). Let's assume the link goes to `https://github.com/kabukky/journey/releases/download/v0.1.9/journey-windows-386.zip`. In the web app console, run
+Go to the [Journey releases page](https://github.com/kabukky/journey/releases) and look up the link to the latest "journey-windows-386.zip" (the 32 bit version for Windows). Let's assume the link goes to `https://github.com/kabukky/journey/releases/download/v0.1.9/journey-windows-386.zip`. In the web app console, run
 
     curl -L -O https://github.com/kabukky/journey/releases/download/v0.1.9/journey-windows-386.zip
 
