@@ -17,7 +17,7 @@ Go to the [Journey releases page](https://github.com/kabukky/journey/releases) a
 
 **NOTE:** Depending on the plan you use with you Web App, you either need to use the 32 bit version of Journey (Free and Shared) or may try the 64 bit version of Journey (Basic and above). To use the 64 bit version, 64 bit mode should be enabled under Azure Portal "Home"->Your Web App name->"All Settings"->"Application Settings"->"Platform".
 
-Let's assume the link goes to `https://github.com/kabukky/journey/releases/download/v0.1.9/journey-windows-386.zip`. In the web app console, run
+Let's assume the link goes to `https://github.com/kabukky/journey/releases/download/v0.1.9/journey-windows-386.zip`. In the web app console, change to `D:\home\site\wwwroot` and run
 
     curl -L -O https://github.com/kabukky/journey/releases/download/v0.1.9/journey-windows-386.zip
 
@@ -28,6 +28,8 @@ to download the zipped Journey release. Then run
 to extract the zip file. Finally, rename the extracted folder to "journey" by running:
 
     rename journey-windows-386 journey
+
+All the extracted files (including `journey.exe`) should now be located under `D:\home\site\wwwroot\journey\`.
 
 You may now delete the zip file:
 
@@ -68,14 +70,15 @@ Next, you have to create a `D:\home\site\wwwroot\Web.Config` file that will tell
     </system.webServer>
 </configuration>
 ```
-You could use Kudu (see above) to create and edit the file OR you could simply download the [Gist](https://gist.github.com/kabukky/679fe447e5114d94f6de) that I provided as a convenience. To do that, run
+You could use Kudu (see above) to create and edit the file OR you could simply download the [Gist](https://gist.github.com/kabukky/679fe447e5114d94f6de) that I provided as a convenience. To do that, change into `D:\home\site\wwwroot` and run
 
     curl -L http://bit.ly/1bMqG0X --output Web.Config
 
-in `D:\home\site\wwwroot` to save the content of that Gist to `Web.Config`.
+in to save the content of that Gist to `Web.Config`.
 
 ### 5. Use Journey
-Visit `http://<yoursite>.azurewebsites.net` in your browser. You'll be presented with your new Journey blog in all its glory.
+Don't start the `journey.exe` manually! IIS will do that for you (we just told it that in the `Web.Config`).
+So just visit `http://<yoursite>.azurewebsites.net` in your browser. You'll be presented with your new Journey blog in all its glory.
 
 To create your admin account, visit
 
