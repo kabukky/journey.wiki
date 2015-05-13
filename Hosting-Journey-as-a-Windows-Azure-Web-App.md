@@ -13,7 +13,7 @@ If you can't or won't use the Kudu console, you may stay on the Azure Portal. On
 
 You will be presented with console access to your web app. In the following, we will assume the console is in the `D:\home\site\wwwroot` directory.
 
-Go to the [Journey releases page](https://github.com/kabukky/journey/releases) and look up the link to the latest "journey-windows-386.zip" (the 32 bit version for Windows). Let's assume the link goes to `https://github.com/kabukky/journey/releases/download/v0.1.9/journey-windows-386.zip`. In the web app console, run
+Go to the [Journey releases page](https://github.com/kabukky/journey/releases) and look up the link to the latest "journey-windows-386.zip" (the 32 bit version for Windows, you need at least Journey 0.1.9 to run it as an Azure Web App). Let's assume the link goes to `https://github.com/kabukky/journey/releases/download/v0.1.9/journey-windows-386.zip`. In the web app console, run
 
     curl -L -O https://github.com/kabukky/journey/releases/download/v0.1.9/journey-windows-386.zip
 
