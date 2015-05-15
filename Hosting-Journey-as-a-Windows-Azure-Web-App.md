@@ -1,7 +1,7 @@
 ## 1. Create a new Web App
 Log into the [Azure Portal](https://portal.azure.com).
 
-Click on "+ NEW" in the bottom left corner. Then click in "Web + Mobile" -> "Web App" and fill out the form.
+Click on "+ NEW" in the bottom left corner. Then click on "Web + Mobile" -> "Web App" and fill out the form.
 
 Your web app is now being created. After that's done, click on it in your portal "Home" page.
 
@@ -74,11 +74,11 @@ You could use Kudu (see above) to create and edit the file OR you could simply d
 
     curl -L http://bit.ly/1bMqG0X --output Web.Config
 
-in to save the content of that Gist to `Web.Config`.
+to save the content of that Gist to `Web.Config`.
 
 ### 5. Use Journey
 Don't start the `journey.exe` manually! IIS will do that for you (we just told it that in the `Web.Config`).
-So just visit `http://<yoursite>.azurewebsites.net` in your browser. You'll be presented with your new Journey blog in all its glory.
+So just visit `http://<yoursite>.azurewebsites.net` in your browser and you'll be presented with your new Journey blog in all its glory.
 
 To create your admin account, visit
 
