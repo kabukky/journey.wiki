@@ -12,7 +12,7 @@
 4. `-http-port=portnumber`
     - Will override the port used for the HTTP server as set in the `config.json`. Example: `-http-port=8080`
 5. `-https-port=portnumber`
-    - Will override the port used for the HTTPS server as set in the `config.json`. Example: `-http-port=8081`
+    - Will override the port used for the HTTPS server as set in the `config.json`. Example: `-https-port=8081`
 
 ### 2. Can I use Journey as a Windows Azure Web App?
 Yes! Refer to [Hosting Journey as a Windows Azure Web App](Hosting-Journey-as-a-Windows-Azure-Web-App) for more information.
