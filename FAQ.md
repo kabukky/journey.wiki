@@ -27,6 +27,14 @@ Refer to [Creating a Journey Plugin](Creating-a-Journey-Plugin) for more informa
 ### 5. Can I use my existing Ghost data with Journey?
 Yes! You can migrate your Ghost blog to Journey easily. Refer to [Migrating from Ghost to Journey](Migrating-from-Ghost-to-Journey) for more information.
 
+### 6. I lost my password, how do I reset it?
+You will find the database in your-journey-folder/content/data/journey.db. Start the sqlite3 shell. 
+
+    $ sqlite3 content/data/journey.db
+    sqlite> update users set password='$2a...' where name='your-username';
+
+Replacing your-username with the username you want to reset the password for, and $2a... with the encrypted form of the password. To generate an encrypted password you can use [this program](https://gist.github.com/stemid/929ccd93bac3c5420f4d). 
+
 ## Errors
 ### 1. Starting Journey gives me this error: "/lib/x86_64-linux-gnu/libc.so.6: version `GLIBC_2.14' not found (required by journey)"
 Your Linux distribution ships with an older version of libc6. Try updating libc6.
