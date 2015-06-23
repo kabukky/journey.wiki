@@ -157,9 +157,9 @@ table:
 ### Arguments
 table:
 ```
-{ string = string, -- e.g. if the helper was {{test absolute="true"}}, this would be "absolute" = "true"
-string = string,   -- (quotation marks around the second part are ignored)
-string = string, ... } -- {{test argument}} on the other hand would be "argument" = ""
+{ string = string, -- e.g. if the helper was {{test absolute="true"}}, this would be "absolute" = "true" (quotation marks around the second part are ignored) {{test argument}} on the other hand would be "argument" = ""
+string = string,
+string = string, ... }
 ```
 
 ## Notes
