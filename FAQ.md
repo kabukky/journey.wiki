@@ -27,7 +27,10 @@ Refer to [Creating a Journey Plugin](Creating-a-Journey-Plugin) for more informa
 ### 5. Can I use my existing Ghost data with Journey?
 Yes! You can migrate your Ghost blog to Journey easily. Refer to [Migrating from Ghost to Journey](Migrating-from-Ghost-to-Journey) for more information.
 
-### 6. I lost my password, how do I reset it?
+### 6. Can I host static files with journey?
+Yes! Files placed in `your-journey-folder/content/pages` will be served under `http://yourblog.url/pages/`.
+
+### 7. I lost my password, how do I reset it?
 You will find the database in your-journey-folder/content/data/journey.db. Start the sqlite3 shell. 
 
     $ sqlite3 content/data/journey.db
