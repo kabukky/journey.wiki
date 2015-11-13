@@ -163,5 +163,5 @@ string = string, ... }
 ```
 
 ## Notes
-- If you'd like to use your custom helper as an if argument, your Lua function needs to return an empty string ("") for false, any other string (e.g. "t") for true.
+- If you'd like to use your custom helper as an if argument in a theme, your Lua function needs to return an empty string ("") for false, any other string (e.g. "t") for true.
 - Journey uses [GopherLua](https://github.com/yuin/gopher-lua) to execute plugins. GopherLua implements its own Lua VM, so please refer to the GopherLua [Read Me](https://github.com/yuin/gopher-lua#differences-between-lua-and-gopherlua) for differences to the standard Lua VM.
