@@ -1,8 +1,8 @@
 Running Journey using the automatically generated SSL certificate is fine for testing purposes. But once you are running Journey in production, you want a certificate signed by an authority that's trusted by browsers and operating systems.
 
-Unfortunately, that'll cost you at most places. Comodo for example charges $100 for a certificate that's valid for one year. The Internet Security Research Group is working on [fixing that](https://letsencrypt.org), but at the time of writing that certificate authority isn't available.
+Unfortunately, that'll cost you at most places. Comodo for example charges $100 for a certificate that's valid for one year. ~~The Internet Security Research Group is working on [fixing that](https://letsencrypt.org), but at the time of writing that certificate authority isn't available.~~ Let's Encrypt is now open for anyone to use. Learn more at <https://letsencrypt.org>
 
-Therefore, the only alternative is [StartSSL](https://www.startssl.com). StartSSL will issue a certificate for your domain that's valid for one year, free of charge. You will still have to pay them to revoke the certificate should something like [Heartbleed](http://heartbleed.com) happen again, but for now it's your only shot at a free and widely trusted server certificate.
+An alternative is [StartSSL](https://www.startssl.com). StartSSL will issue a certificate for your domain that's valid for one year, free of charge. You will still have to pay them to revoke the certificate should something like [Heartbleed](http://heartbleed.com) happen again, but for now it's your only shot at a free and widely trusted server certificate.
 
 Sign up with [StartSSL](https://www.startssl.com) and generate the server certificate and private key for your domain. Read the instructions carefully or consult one of the many tutorials out there that show you how to use StartSSL.
 
