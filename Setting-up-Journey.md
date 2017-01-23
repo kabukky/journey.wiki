@@ -57,7 +57,7 @@ NOTE: If you want to change the port to 443 (HTTPS default) Journey will probabl
 
 This will change the *HTTPS* setting of your Journey blog. There are three possible values:
 - "None"
-  - Your Journey blog and admin area will only be accessible by HTTPS, NO HTTPS support is available.
+  - Your Journey blog and admin area will only be accessible by HTTP, NO HTTPS support is available.
 - "AdminOnly"
   - Your admin area will ONLY be accessible by HTTPS (HTTP connections will be redirected to HTTPS), your Journey blog will be accessible by both HTTP and HTTPS.
 - "All"
