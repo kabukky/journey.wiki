@@ -87,6 +87,10 @@ This will change the *HTTPS* url of your Journey blog. Change this to the host n
 
 The "HttpsUrl" setting is used to redirect incoming HTTP connections to HTTPS.
 
+**"UseLetsEncrypt"**
+
+If true, Journey will automatically get the required HTTPS certificates from Let's Encrypt. You need to run Journey on a publicly accessible domain for it to work. The domain must be specified in "HttpsUrl".
+
 ## 3. Choose a theme
 The Promenade theme is included by default to make Journey work out of the box. However, it is only intended to be used on a one author, personal website.
 
