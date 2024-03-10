@@ -14,6 +14,14 @@ In your terminal, change into that journey folder and run
 
 This will download the default theme into $GOPATH/src/github.com/kabukky/journey/content/themes.
 
+You now need to initialize journey as its main module
+
+   go mod init
+
+And sync the vendor directory
+
+   go mod vendor
+
 Still in that journey folder run
 
     go build
